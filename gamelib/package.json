@@ -16,7 +16,7 @@
     "minisearch": "^7.2.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
-    "react-router-dom": "^7.17.0",
+    "react-router-dom": "^7.18.2",
     "sweetalert2": "^11.26.25",
     "sweetalert2-react-content": "^5.1.2",
     "universal-cookie": "^8.1.2"
